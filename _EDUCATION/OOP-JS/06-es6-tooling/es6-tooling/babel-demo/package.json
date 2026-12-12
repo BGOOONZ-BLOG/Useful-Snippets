@@ -10,7 +10,7 @@
   "author": "Bolaji Ayodeji",
   "license": "ISC",
   "devDependencies": {
-    "@babel/cli": "7.16.0",
+    "@babel/cli": "8.1.7",
     "@babel/core": "7.16.5",
     "@babel/preset-env": "7.16.5"
   }
